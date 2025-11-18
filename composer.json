@@ -1,0 +1,6 @@
+{
+    "name": "cellenza/copilot-hackathon_php",
+    "require": {
+        "phpunit/phpunit": "^12.4"
+    }
+}
